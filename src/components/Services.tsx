@@ -22,7 +22,7 @@ export function Services() {
         <Reveal className="max-w-3xl">
           <p className="eyebrow">What We Do</p>
           <h2 className="mt-4 font-display text-4xl md:text-6xl text-timber leading-[1.05]">
-            Everything your garden<br /><span className="italic text-moss">needs — done right.</span>
+            Everything your garden needs<br /><span className="italic text-moss">done right.</span>
           </h2>
           <p className="mt-6 text-text-muted text-lg max-w-xl">
             One trusted craftsman. Six core services. Zero subcontractors. Every job finished to the standard we'd want at our own home.
