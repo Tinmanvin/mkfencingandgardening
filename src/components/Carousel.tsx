@@ -8,7 +8,7 @@ import g4 from "@/assets/gallery-4.jpg";
 const slides = [
   { src: g1, label: "Featheredge fence install — Pagham" },
   { src: g2, label: "Custom oak driveway gate — Chichester" },
-  { src: g3, label: "Hedge shaping — Bognor Regis" },
+  { src: g3, label: "Hedge shaping — Aldwick" },
   { src: g4, label: "Garden clearance — Selsey" },
 ];
 
