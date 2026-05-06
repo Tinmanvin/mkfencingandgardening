@@ -32,8 +32,8 @@ export function WhyMatt() {
               {points.map((p, i) => (
                 <Reveal key={p.t} delay={i * 0.1}>
                   <li className="flex gap-5">
-                    <div className="shrink-0 w-10 h-10 rounded-full bg-moss text-cream flex items-center justify-center font-display">
-                      {i + 1}
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-moss text-cream flex items-center justify-center font-display leading-none pt-[2px]">
+                      <span className="block">{i + 1}</span>
                     </div>
                     <div>
                       <h4 className="font-display text-xl text-timber">{p.t}</h4>
