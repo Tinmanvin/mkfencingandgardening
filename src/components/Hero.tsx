@@ -33,7 +33,7 @@ export function Hero() {
           transition={{ delay: 0.7, duration: 0.8 }}
           className="mt-8 max-w-xl text-cream/80 text-lg leading-relaxed"
         >
-          Professional fencing, beautiful gardens — done right, first time. Family-run craftsmanship serving West Sussex since day one.
+          Professional fencing, beautiful gardens, done right, first time. Family-run craftsmanship serving West Sussex since day one.
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
