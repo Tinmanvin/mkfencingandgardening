@@ -7,8 +7,8 @@ import imgTransform from "@/assets/service-transform.png";
 import imgClearance from "@/assets/service-clearance.png";
 
 const services = [
-  { n: "01", title: "Fencing Installation", desc: "Panels, posts, closeboard & featheredge — built to weather every storm.", icon: "M3 21h18M5 21V8l7-4 7 4v13M9 12h6M9 16h6", image: imgFencing, objectPosition: "center 75%" },
-  { n: "02", title: "Gate Installation", desc: "Single & double gates, security-first, perfectly hung and balanced.", icon: "M4 4v16M20 4v16M4 12h16M8 8v8M16 8v8", image: imgGate, objectPosition: "center 25%" },
+  { n: "01", title: "Fencing Installation", desc: "Panels, posts, closeboard & featheredge — built to weather every storm.", icon: "M3 21h18M5 21V8l7-4 7 4v13M9 12h6M9 16h6", image: imgFencing, objectPosition: "center 25%" },
+  { n: "02", title: "Gate Installation", desc: "Single & double gates, security-first, perfectly hung and balanced.", icon: "M4 4v16M20 4v16M4 12h16M8 8v8M16 8v8", image: imgGate, objectPosition: "center 75%" },
   { n: "03", title: "Tree & Stump Removal", desc: "Safe, clean removal with stumps ground out — no mess left behind.", icon: "M12 22V8M8 12l4-4 4 4M9 5a3 3 0 1 1 6 0M6 8a3 3 0 1 1 6 0M12 8a3 3 0 1 1 6 0", image: imgTree },
   { n: "04", title: "Hedge Trimming", desc: "Precision shaping for healthy, sculpted hedges — all cuttings hauled away.", icon: "M3 18c4-6 14-6 18 0M3 18v3h18v-3M7 14V8M12 14V6M17 14V8", image: imgHedge },
   { n: "05", title: "Garden Transformation", desc: "Full redesigns — turning bland new-builds into gardens you love.", icon: "M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z", image: imgTransform },
