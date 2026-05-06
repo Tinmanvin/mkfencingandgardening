@@ -30,7 +30,7 @@ export function Contact() {
             <h2 className="mt-4 font-display text-4xl md:text-6xl leading-[1.05]">
               Ready to transform<br /><span className="italic">your garden?</span>
             </h2>
-            <p className="mt-6 text-cream/80 text-lg max-w-md">Free, no-pressure quotes. Direct line to Matt — no call centres, no chasing.</p>
+            <p className="mt-6 text-cream/80 text-lg max-w-md">Free, no-pressure quotes. Direct line to Matt, no call centres, no chasing.</p>
 
             <div className="mt-12 space-y-6">
               <a href="tel:07846689457" className="block group">
