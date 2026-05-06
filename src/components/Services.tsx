@@ -43,11 +43,6 @@ export function Services() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-timber/60 via-timber/10 to-transparent" />
                   
-                  <div className="absolute bottom-4 left-4 w-12 h-12 rounded-xl bg-cream/90 backdrop-blur flex items-center justify-center text-moss">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                      <path d={s.icon} />
-                    </svg>
-                  </div>
                 </div>
                 <div className="p-8">
                   <h3 className="font-display text-2xl text-timber">{s.title}</h3>
