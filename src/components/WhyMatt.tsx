@@ -4,7 +4,7 @@ import matt from "@/assets/matt.jpg";
 const points = [
   { t: "Reliable", d: "Shows up when he says he will. Finishes on time." },
   { t: "Considerate", d: "Tidy on site. Respectful of neighbours. Leaves it cleaner than he found it." },
-  { t: "Skilled", d: "Custom panels, awkward corners, large trees — handled with care." },
+  { t: "Skilled", d: "Custom panels, awkward corners, large trees, handled with care." },
   { t: "Honest", d: "Fair pricing, transparent quotes, no nasty surprises at the end." },
 ];
 
