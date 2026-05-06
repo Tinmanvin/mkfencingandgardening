@@ -25,7 +25,7 @@ export function WhyMatt() {
             <Reveal>
               <p className="eyebrow">Why MK</p>
               <h2 className="mt-4 font-display text-4xl md:text-5xl text-timber leading-[1.1]">
-                Why homeowners across<br />West Sussex <span className="italic text-moss">choose Matt.</span>
+                Why homeowners across West Sussex<br /><span className="italic text-moss">choose Matt.</span>
               </h2>
             </Reveal>
             <ul className="mt-10 space-y-7">
