@@ -15,7 +15,7 @@ export function Contact() {
             <p className="mt-4 text-text-muted">Based in Pagham, working across the county. If you're nearby, we'll be there.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-2">
               {towns.map((t) => (
-                <span key={t} className="px-4 py-1.5 rounded-full text-xs tracking-wider uppercase border border-border bg-card text-text-dark">{t}</span>
+                <span key={t} className="px-4 py-1.5 rounded-full text-xs tracking-wider uppercase border border-border bg-card text-text-dark cursor-default transition-[transform,background-color,color,border-color] duration-150 ease-out hover:scale-110 hover:bg-moss hover:text-cream hover:border-moss hover:shadow-md">{t}</span>
               ))}
             </div>
           </Reveal>
