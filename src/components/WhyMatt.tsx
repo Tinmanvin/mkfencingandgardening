@@ -2,7 +2,7 @@ import { Reveal } from "./Reveal";
 import matt from "@/assets/matt.jpg";
 
 const points = [
-  { t: "Reliable", d: "Custom panels, awkward corners, large trees all handled with care." },
+  { t: "Reliable", d: "Shows up when he says he will. Finishes on time. No drama." },
   { t: "Considerate", d: "Tidy on site. Respectful of neighbours. Leaves it cleaner than he found it." },
   { t: "Skilled", d: "Custom panels, awkward corners, large trees — handled with care." },
   { t: "Honest", d: "Fair pricing, transparent quotes, no nasty surprises at the end." },
@@ -32,8 +32,8 @@ export function WhyMatt() {
               {points.map((p, i) => (
                 <Reveal key={p.t} delay={i * 0.1}>
                   <li className="flex gap-5">
-                    <div className="shrink-0 w-10 h-10 rounded-full bg-moss text-cream flex items-center justify-center font-display leading-none pt-[2px]">
-                      <span className="block">{i + 1}</span>
+                    <div className="shrink-0 w-10 h-10 rounded-full bg-moss text-cream flex items-center justify-center font-display">
+                      {i + 1}
                     </div>
                     <div>
                       <h4 className="font-display text-xl text-timber">{p.t}</h4>
