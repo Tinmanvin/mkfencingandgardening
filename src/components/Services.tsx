@@ -19,10 +19,10 @@ export function Services() {
   return (
     <section id="services" className="relative tex-linen tex-grain bg-cream py-28 md:py-40">
       <div className="max-w-7xl mx-auto px-6">
-        <Reveal className="max-w-3xl">
+        <Reveal className="max-w-5xl">
           <p className="eyebrow">What We Do</p>
           <h2 className="mt-4 font-display text-4xl md:text-6xl text-timber leading-[1.05]">
-            Everything your garden needs<br /><span className="italic text-moss">done right.</span>
+            <span className="whitespace-nowrap">Everything your garden needs</span><br /><span className="italic text-moss">done right.</span>
           </h2>
           <p className="mt-6 text-text-muted text-lg max-w-xl">
             One trusted craftsman. Six core services. Zero subcontractors. Every job finished to the standard we'd want at our own home.
