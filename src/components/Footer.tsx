@@ -37,7 +37,7 @@ export function Footer() {
       <div className="border-t border-cream/10">
         <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-cream/50">
           <p>© 2026 MK Fencing & Gardening. Pagham, West Sussex.</p>
-          <p className="tracking-[0.3em] uppercase">Built with craft.</p>
+          <p className="tracking-[0.3em] uppercase">Built with Atlas AI ⚡️</p>
         </div>
       </div>
     </footer>
