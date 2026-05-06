@@ -1,0 +1,48 @@
+import { Reveal } from "./Reveal";
+
+const services = [
+  { n: "01", title: "Fencing Installation", desc: "Panels, posts, closeboard & featheredge — built to weather every storm.", icon: "M3 21h18M5 21V8l7-4 7 4v13M9 12h6M9 16h6" },
+  { n: "02", title: "Gate Installation", desc: "Single & double gates, security-first, perfectly hung and balanced.", icon: "M4 4v16M20 4v16M4 12h16M8 8v8M16 8v8" },
+  { n: "03", title: "Tree & Stump Removal", desc: "Safe, clean removal with stumps ground out — no mess left behind.", icon: "M12 22V8M8 12l4-4 4 4M9 5a3 3 0 1 1 6 0M6 8a3 3 0 1 1 6 0M12 8a3 3 0 1 1 6 0" },
+  { n: "04", title: "Hedge Trimming", desc: "Precision shaping for healthy, sculpted hedges — all cuttings hauled away.", icon: "M3 18c4-6 14-6 18 0M3 18v3h18v-3M7 14V8M12 14V6M17 14V8" },
+  { n: "05", title: "Garden Clearance", desc: "From overgrown to pristine. We clear, haul and leave it spotless.", icon: "M3 6h18M5 6l1 14h12l1-14M10 11v6M14 11v6M9 6V4h6v2" },
+  { n: "06", title: "Garden Transformation", desc: "Full redesigns — turning bland new-builds into gardens you love.", icon: "M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z" },
+];
+
+export function Services() {
+  return (
+    <section id="services" className="relative tex-linen tex-grain bg-cream py-28 md:py-40">
+      <div className="max-w-7xl mx-auto px-6">
+        <Reveal className="max-w-3xl">
+          <p className="eyebrow">What We Do</p>
+          <h2 className="mt-4 font-display text-4xl md:text-6xl text-timber leading-[1.05]">
+            Everything your garden<br /><span className="italic text-moss">needs — done right.</span>
+          </h2>
+          <p className="mt-6 text-text-muted text-lg max-w-xl">
+            One trusted craftsman. Six core services. Zero subcontractors. Every job finished to the standard we'd want at our own home.
+          </p>
+        </Reveal>
+
+        <div className="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {services.map((s, i) => (
+            <Reveal key={s.n} delay={i * 0.08}>
+              <div className="group relative bg-card rounded-2xl p-8 h-full overflow-hidden border border-border/50 transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_30px_60px_-20px_rgba(0,0,0,0.15)]">
+                <div className="absolute top-0 left-0 right-0 h-[2px] bg-moss origin-left scale-x-0 group-hover:scale-x-100 transition-transform duration-700" />
+                <div className="flex items-start justify-between">
+                  <div className="w-14 h-14 rounded-xl bg-moss/10 flex items-center justify-center text-moss">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+                      <path d={s.icon} />
+                    </svg>
+                  </div>
+                  <span className="font-display text-text-muted/40 text-xl">{s.n}</span>
+                </div>
+                <h3 className="mt-6 font-display text-2xl text-timber">{s.title}</h3>
+                <p className="mt-3 text-text-muted leading-relaxed">{s.desc}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
